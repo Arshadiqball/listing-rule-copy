@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "quiet hours",
+    "no parties",
+    "no smoking",
+    "shoes off"
+  ],
+  "picked": [
+    "quiet hours",
+    "no parties",
+    "no smoking"
+  ]
+}
